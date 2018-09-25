@@ -1,9 +1,11 @@
 This page contains detailed instructions for installing `walli-server`.
+
 # Requirements
-* [Node.js v10 or higher.](https://nodejs.org/en/)
-* [Node-gyp](https://github.com/nodejs/node-gyp#installation)
-* [Btcd](https://github.com/btcsuite/btcd#installation)
+* [Node.js](https://nodejs.org/) v10 or higher
+* [node-gyp](https://github.com/nodejs/node-gyp#installation)
+* [BTCD](https://github.com/btcsuite/btcd#installation)
 * [LND](https://github.com/lightningnetwork/lnd/blob/master/docs/INSTALL.md)
+
 # Cloning from GitHub
 Testers and developers should clone the repository from GitHub and install dependencies.
 ```
