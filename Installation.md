@@ -1,4 +1,4 @@
-This page contains detailed instructions for installing `walli-server`.
+This page contains detailed instructions for installing `xchange`.
 
 # Requirements
 * [Node.js](https://nodejs.org/) v10 or higher
