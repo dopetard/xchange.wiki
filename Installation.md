@@ -9,8 +9,8 @@ This page contains detailed instructions for installing `xchange`.
 # Cloning from GitHub
 Testers and developers should clone the repository from GitHub and install dependencies.
 ```
-git clone https://github.com/dopetard/walli-server.git
-cd walli-server
+git clone https://github.com/dopetard/xchange.git
+cd xchange
 npm install
 npm run compile
 ```
